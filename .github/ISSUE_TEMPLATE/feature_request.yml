@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest a focused improvement to CLOUD OFF.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What cloud setting or workflow is hard to manage today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iPhone
+        - Android phone
+        - Samsung Galaxy
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: OS or privacy constraints
+      description: Note any manual steps, permissions, app-store rules, or safety risks.

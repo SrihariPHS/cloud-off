@@ -1,5 +1,9 @@
 # CLOUD OFF
 
+<p align="center">
+  <img src="docs/images/cloud-off-banner.webp" alt="CLOUD OFF app banner with iPhone and Android screenshots" />
+</p>
+
 One private, guided place to review automatic cloud backups and syncing on iPhone and Android.
 
 CLOUD OFF does one job: it makes the phone’s cloud settings easier to find, changes Android’s system-wide auto-sync setting through a real OS API, and guides you through everything that must be changed manually.
@@ -13,6 +17,22 @@ The iOS experience uses native push/modal transitions, subtle Reanimated press f
 - **iPhone settings are guided-only.** Apple does not let third-party apps change or deep-link to arbitrary iCloud Settings pages.
 - **OFF · YOU CONFIRMED is not OS verification.** It means you checked the setting yourself.
 - **Nothing in the cloud is deleted.** Existing backups, photos, messages and files stay where they are.
+
+## Screenshots
+
+### iPhone
+
+<p align="center">
+  <img src="docs/images/ios-preview.webp" alt="CLOUD OFF iPhone home, safety and guided control screens" />
+</p>
+
+### Android
+
+<p align="center">
+  <img src="docs/images/android-preview.webp" alt="CLOUD OFF Android home, verified auto-sync and app guidance screens" />
+</p>
+
+Store-ready image sizes and regeneration commands are in [docs/STORE_ASSETS.md](docs/STORE_ASSETS.md).
 
 ## Requirements
 
@@ -60,6 +80,12 @@ cd android
 - Android app-data backup and Expo remote updates are disabled.
 
 See [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) for the exact integration matrix and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design.
+
+## Architecture
+
+<p align="center">
+  <img src="docs/images/architecture.svg" alt="CLOUD OFF service catalog, device filter, app state, native Android module, manual guidance and local storage" />
+</p>
 
 ## Project map
 

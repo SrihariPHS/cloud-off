@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a reproducible problem with CLOUD OFF.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include personal data, account names, photos, contacts, or cloud links.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iPhone
+        - Android phone
+        - Samsung Galaxy
+        - Android emulator
+        - iPhone Simulator
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OS and app version
+      placeholder: iOS 27.2, CLOUD OFF 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact taps or deep link.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or logs
+      description: Remove personal information before attaching evidence.
