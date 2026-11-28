@@ -1,25 +1,55 @@
 {
   "expo": {
-    "name": "cloud-off",
+    "name": "CLOUD OFF",
     "slug": "cloud-off",
     "version": "1.0.0",
+    "description": "One private, guided place to review cloud backups and syncing on your phone.",
+    "platforms": ["ios", "android"],
     "orientation": "portrait",
     "icon": "./assets/icon.png",
+    "scheme": "cloud-off",
     "userInterfaceStyle": "light",
+    "backgroundColor": "#F5F5F2",
+    "primaryColor": "#111111",
+    "updates": {
+      "enabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "./plugins/with-cloud-off.js",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "app.cloudoff.mobile",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CADisableMinimumFrameDurationOnPhone": true
+      }
     },
     "android": {
+      "package": "app.cloudoff.mobile",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#EAF4FF",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
+      "permissions": [
+        "android.permission.READ_SYNC_SETTINGS",
+        "android.permission.WRITE_SYNC_SETTINGS"
+      ],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ],
+      "allowBackup": false,
       "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
     }
   }
 }

@@ -1,0 +1,84 @@
+# CLOUD OFF
+
+One private, guided place to review automatic cloud backups and syncing on iPhone and Android.
+
+CLOUD OFF does one job: it makes the phone’s cloud settings easier to find, changes Android’s system-wide auto-sync setting through a real OS API, and guides you through everything that must be changed manually.
+
+The iOS experience uses native push/modal transitions, subtle Reanimated press feedback, animated progress and status changes, restrained haptics, and reduced-motion fallbacks.
+
+## Honest limits
+
+- **Android master auto-sync is real.** The app reads and writes `ContentResolver.setMasterSyncAutomatically(...)`, then reads the value back before reporting OFF or ON.
+- **App-specific backups are manual.** Google Photos, WhatsApp, OneDrive, Dropbox, Chrome and Samsung settings do not expose safe third-party write APIs. CLOUD OFF opens the app or a supported Settings screen and provides steps.
+- **iPhone settings are guided-only.** Apple does not let third-party apps change or deep-link to arbitrary iCloud Settings pages.
+- **OFF · YOU CONFIRMED is not OS verification.** It means you checked the setting yourself.
+- **Nothing in the cloud is deleted.** Existing backups, photos, messages and files stay where they are.
+
+## Requirements
+
+- Node.js 22.13 or newer
+- Xcode 26.4 or newer for iOS
+- Android SDK 37 and JDK 21 for Android
+- A development build is required because CLOUD OFF includes a local native Android module. Expo Go cannot run that integration.
+
+## Run locally
+
+```bash
+npm install
+npx expo prebuild --clean
+
+# iOS Simulator
+npm run ios
+
+# Android emulator or device
+npm run android
+```
+
+The first native build can take several minutes. After native code changes, rebuild the app; JavaScript changes use Fast Refresh.
+
+## Verify
+
+```bash
+npm run verify
+npx expo-doctor
+```
+
+`npm run verify` runs TypeScript, unit tests, lint and the catalog integrity check. The Android native module also has Robolectric tests:
+
+```bash
+cd android
+./gradlew :cloud-off-sync:testDebugUnitTest
+```
+
+## Privacy
+
+- No account, registration, analytics, tracking or ads.
+- No access to photos, contacts, files or messages.
+- Checklist progress is stored only in app-local storage.
+- No CLOUD OFF server receives user information.
+- Android’s only custom permissions are the two sync-settings permissions, plus package-visibility queries for known checklist apps. The Expo/React Native runtime also declares INTERNET; CLOUD OFF’s own code makes no network requests.
+- Android app-data backup and Expo remote updates are disabled.
+
+See [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) for the exact integration matrix and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design.
+
+## Project map
+
+```text
+src/app/                 Expo Router screens
+src/components/          Reusable interface components
+src/domain/              Service catalog, status model and progress schema
+src/lib/                 Device detection, navigation, storage and Android bridge
+src/state/               App-owned state and persistence
+modules/cloud-off-sync/  Local Android native module and tests
+plugins/                 Native configuration plugin
+config/                  Shared Android package and iOS scheme targets
+scripts/                 Repeatable verification and icon generation
+```
+
+## Regenerate the app icon
+
+The icon is a clean interpretation of the supplied blue A mark.
+
+```bash
+python3 scripts/generate-icons.py
+```

@@ -1,0 +1,18 @@
+{
+  "androidPackages": {
+    "chrome": "com.android.chrome",
+    "dropbox": "com.dropbox.android",
+    "googleDrive": "com.google.android.apps.docs",
+    "googlePhotos": "com.google.android.apps.photos",
+    "onedrive": "com.microsoft.skydrive",
+    "whatsapp": "com.whatsapp"
+  },
+  "iosSchemes": {
+    "chrome": ["googlechrome", "chromelink"],
+    "dropbox": ["dbx-oauthw", "dbapi-2", "dbapi-1"],
+    "googleDrive": ["googledrive"],
+    "googlePhotos": ["googlephotos"],
+    "onedrive": ["msonedrive"],
+    "whatsapp": ["whatsapp"]
+  }
+}
