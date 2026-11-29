@@ -26,6 +26,35 @@ All visuals use real app screenshots. No AI-generated UI is used.
 
 Store screenshots show test progress from the audit. Capture fresh screenshots from a clean install before submission if you want a zero-progress listing.
 
+## Explanatory graphics
+
+Generated 29 November 2026 by `scripts/generate-explanatory-assets.py`. All
+use real app screenshots and the app's own copy.
+
+| File | Size | Use |
+| --- | --- | --- |
+| `docs/images/how-it-works.webp` | 54 KB | How the guided review works |
+| `docs/images/status-guide.webp` | 47 KB | What OFF · VERIFIED and OFF · YOU CONFIRMED mean |
+| `docs/images/integration-matrix.webp` | 48 KB | Which settings are real, guided or manual |
+| `docs/images/privacy-story.webp` | 29 KB | Privacy story |
+| `docs/images/feature-one-button.webp` | 28 KB | One guided flow |
+| `docs/images/feature-real-android.webp` | 33 KB | Real Android auto-sync control |
+| `docs/images/feature-iphone-guide.webp` | 34 KB | Guided iPhone steps |
+| `docs/images/feature-honest-status.webp` | 33 KB | Honest status reporting |
+| `docs/images/feature-safety-warning.webp` | 30 KB | Safety warning first |
+| `docs/images/feature-deep-link-gate.webp` | 27 KB | Deep link stops at the warning |
+| `docs/images/feature-local-only.webp` | 29 KB | Checklist stays on the device |
+| `docs/images/feature-privacy-first.webp` | 34 KB | No account, no tracking, no ads |
+
+## Demo video
+
+| File | Length | Size | Use |
+| --- | --- | --- |
+| `assets/video/cloud-off-demo.mp4` | 24 seconds | 2.7 MB | App demo film |
+| `assets/video/cloud-off-explainer.mp4` | 39 seconds | 2.7 MB | App explainer film |
+
+Re-render from `video/`: `npx remotion render CloudOffDemo ../assets/video/cloud-off-demo.mp4` (demo) or `npx remotion render CloudOffExplainer ../assets/video/cloud-off-explainer.mp4` (explainer). See [video/README.md](../video/README.md).
+
 ## Regenerate
 
 ```bash
