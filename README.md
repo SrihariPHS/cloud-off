@@ -34,6 +34,18 @@ The iOS experience uses native push/modal transitions, subtle Reanimated press f
 
 Store-ready image sizes and regeneration commands are in [docs/STORE_ASSETS.md](docs/STORE_ASSETS.md).
 
+## How it works
+
+![How CLOUD OFF works](docs/images/how-it-works.webp)
+
+![What each status means](docs/images/status-guide.webp)
+
+![Which settings are real, guided or manual](docs/images/integration-matrix.webp)
+
+![Privacy story](docs/images/privacy-story.webp)
+
+Watch the 24-second demo: [assets/video/cloud-off-demo.mp4](assets/video/cloud-off-demo.mp4). Watch the 39-second explainer: [assets/video/cloud-off-explainer.mp4](assets/video/cloud-off-explainer.mp4). To re-render either, see [video/README.md](video/README.md).
+
 ## Requirements
 
 - Node.js 22.13 or newer
@@ -69,6 +81,10 @@ npx expo-doctor
 cd android
 ./gradlew :cloud-off-sync:testDebugUnitTest
 ```
+
+## Store submission
+
+Ready to submit: audit passed, store images verified, demo video rendered. See [docs/SUBMISSION.md](docs/SUBMISSION.md) for the step-by-step runbook, [docs/STORE_LISTING.md](docs/STORE_LISTING.md) for paste-ready store copy, and [docs/PRIVACY_POLICY.md](docs/PRIVACY_POLICY.md) for the privacy policy (host it at a public URL and fill in the support contact before submitting).
 
 ## Privacy
 
